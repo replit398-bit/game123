@@ -1,0 +1,6 @@
+{
+  "name": "FreePlay Arcade",
+  "description": "Portal game browser gratis bergaya arcade dengan 12 mini-game interaktif yang langsung dimainkan tanpa download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
